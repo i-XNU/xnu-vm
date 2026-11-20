@@ -125,7 +125,7 @@ Assume that we wish to boot macOS 12.4 on an emulated MacBook Pro 13" (M2).
 
 ```Bash
 $ setup-macos.sh Mac14,2 12.4 UniversalMac_12.4_21F2081_Restore.ipsw
-$ boot-ios.sh Mac14,2 12.4 firmware/21F2081__Mac14,2/
+$ boot-macos.sh Mac14,2 12.4 firmware/21F2081__Mac14,2/
 ```
 
 ### Contributions
